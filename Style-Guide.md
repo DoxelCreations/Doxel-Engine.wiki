@@ -1,4 +1,4 @@
-Welcome to the Doxel-Engine wiki!
+````````Welcome to the Doxel-Engine wiki!
 
 
 # Style Guide:
@@ -24,4 +24,3 @@ Class names will be Pascal Case. Ex: MyClass
 **Constants**
 
 Constants are all caps, separated by underscores. Ex: MY_CONSTANT
-
